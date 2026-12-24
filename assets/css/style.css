@@ -1,0 +1,114 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a202c !important;
+}
+
+.nav-link {
+    color: #4a5568 !important;
+    font-weight: 500;
+    margin: 0 10px;
+    padding-bottom: 5px;
+}
+
+.nav-link.active {
+    color: #0d6efd !important;
+    border-bottom: 2px solid #0d6efd;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    font-weight: 600;
+    color: white;
+}
+
+/* Page Headers */
+.page-title {
+    color: #1f2937;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+/* Dashboard Cards */
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    background-color: #ffffff;
+}
+
+.stat-card {
+    padding: 35px 20px;
+    text-align: center; /* Centers the numbers and text */
+}
+
+.stat-card h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #6b7280;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.manage-card {
+    padding: 35px 20px;
+    text-align: center; /* Centers the title and button */
+}
+
+.manage-card h4 {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+
+/* Blue Manage Button */
+.btn-manage {
+    background-color: #0d6efd;
+    color: white;
+    padding: 8px 40px;
+    border-radius: 4px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-manage:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+/* Tables (Matches your second reference image) */
+.table th {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-weight: 700;
+    border-bottom: 2px solid #dee2e6;
+}
